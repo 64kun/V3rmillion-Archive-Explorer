@@ -19,6 +19,8 @@ Because of this, i decided to create an Explorer that helps search, extract all 
 - A large number of highly valuable threads remain there - you can find guides and knowledge that even ChatGPT may not teach, and that are difficult or impossible to find elsewhere on the internet. Even today, there is no forum where you could find even 5% of the information that once existed on v3rmillion.
 - History. Some people may simply want to know: "How was it back then?" - v3rmillion preserves that.
 
+### And don't forget to visit the [discussion](https://github.com/64kun/V3rmillion-Archive-Explorer/discussions/2), created specifically for the topic of archive findings.
+
 # Download
 **The prebuilt search index will be downloaded automatically on first main.py run.**
 
